@@ -1,1 +1,1 @@
-Welcome to the ofbizDemo wiki!
+## Party Data Modal Asignment
